@@ -76,15 +76,6 @@
 
 ---
 
-# 📊 GitHub Stats:
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TAKSSHINAMOORTHY&theme=radical&hide_border=false&include_all_commits=true&count_private=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=TAKSSHINAMOORTHY&theme=radical)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=TAKSSHINAMOORTHY&layout=compact&theme=radical)
-
----
 
 ## 🏆 Achievements
 - 🥇 1st Prize — 2026 Ideathon by Tamizhan Skills  
