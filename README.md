@@ -5,7 +5,7 @@
 ---
 
 # 💫 About Me:
-🎓 B.Tech Artificial Intelligence & Data Science @ Kongu Engineering College (CGPA: 8.20)  
+🎓 B.Tech Artificial Intelligence & Data Science @ Kongu Engineering College (CGPA: 8.19)  
 🤖 Passionate about Artificial Intelligence, Deep Learning & Computer Vision  
 ⚡ Building scalable Full-Stack Web Applications using modern technologies  
 🧠 Exploring advanced AI systems using TensorFlow, OpenCV & YOLOv8  
