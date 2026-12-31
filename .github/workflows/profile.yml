@@ -1,0 +1,29 @@
+name: Refresh public profile
+on:
+  schedule:
+    - cron: '19 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['README.md', 'scripts/profile.py', '.github/workflows/profile.yml']
+permissions:
+  contents: write
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect public GitHub statistics and recent projects
+        run: python3 scripts/profile.py
+      - name: Save changes
+        run: |
+          git add README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public GitHub stats and recent projects"
+          git push origin HEAD:main

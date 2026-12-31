@@ -6,6 +6,11 @@
   <a href="https://github.com/TAKSSHINAMOORTHY?tab=repositories"><img src="./assets/repos.svg" alt="Repositories" width="130"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/TAKSSHINAMOORTHY/TAKSSHINAMOORTHY/raw/refs/heads/main/Taksshinamoorthy-VT.pdf"><strong>Download résumé (PDF)</strong></a> &nbsp; · &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=TAKSSHINAMOORTHY&amp;label=Profile%20views&amp;color=7653b6&amp;style=flat" alt="Profile views">
+</p>
+
 I’m **Taksshinamoorthy V T**, an AI and full-stack developer studying Artificial Intelligence and Data Science at **Kongu Engineering College** (B.Tech, CGPA 8.19).
 
 I like starting with a question. How long should a traffic light stay green? Could my phone double as a gamepad? Here’s what I built to find out.
@@ -39,13 +44,36 @@ I like starting with a question. How long should a traffic light stay green? Cou
 - **[Soil classification](https://github.com/TAKSSHINAMOORTHY/Soil-Classification-Using-Deep-Learning)** — I used transfer learning with MobileNetV2 to classify soil types from photos.
 - **Billing and enterprise management** — I built a MERN app that brings sign-in, billing and business analytics into one dashboard.
 
+## Internship timeline
+
+**Dec 2025 – Apr 2026 · PunchBiz**  
+Full Stack Data Scientist Intern · Remote
+
+I built the product catalog, shopping cart and order management system for Shri Thillai Textiles, including the REST APIs and MongoDB data models.
+
+**Jan 2025 – Dec 2025 · SR Groups**  
+Frontend Engineer Intern · Remote
+
+I built reusable React components across five or more projects and improved how the layouts worked across browsers and screen sizes.
+
 ## Tech stack
 
+<img src="./assets/technologies.svg" width="100%" alt="Python, React, TypeScript, Node.js, MongoDB, TensorFlow and Git">
+
 **AI and computer vision** · Python, TensorFlow, Keras, OpenCV, YOLOv8, CNNs, transfer learning  
-**Web development** · JavaScript, React, Node.js, Express.js  
+**Web development** · JavaScript, TypeScript, React, Node.js, Express.js  
 **Databases** · SQL, MongoDB, MySQL, PostgreSQL  
 **Other languages** · C, C++, Java  
 **Tools and deployment** · Git, VS Code, Vercel, Render
+
+## GitHub activity
+
+<!-- activity:start -->
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTAKSSHINAMOORTHY&query=%24.public_repos&label=Public%20repos&color=7653b6)](https://github.com/TAKSSHINAMOORTHY?tab=repositories)
+![GitHub followers](https://img.shields.io/github/followers/TAKSSHINAMOORTHY?style=flat&color=7653b6)
+
+[Recently updated projects ↗](https://github.com/TAKSSHINAMOORTHY?tab=repositories&sort=updated)
+<!-- activity:end -->
 
 ## Awards and certifications
 
