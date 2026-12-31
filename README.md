@@ -1,100 +1,66 @@
-# Hi 👋, I'm Taksshinamoorthy
+<img src="./assets/dusk.svg" width="100%" alt="Taksshinamoorthy V T — AI and full-stack developer" />
 
-🚀 AI & Full-Stack Developer | Deep Learning Enthusiast | MERN Stack Developer  
+<p align="center">
+  <a href="https://www.linkedin.com/in/taksshinamoorthyvt/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="102"></a>&nbsp;
+  <a href="mailto:taksshinamoorthy@gmail.com"><img src="./assets/email.svg" alt="Email me" width="82"></a>&nbsp;
+  <a href="https://github.com/TAKSSHINAMOORTHY?tab=repositories"><img src="./assets/repos.svg" alt="Repositories" width="130"></a>
+</p>
 
----
+I’m **Taksshinamoorthy V T**, an AI and full-stack developer studying Artificial Intelligence and Data Science at **Kongu Engineering College** (B.Tech, CGPA 8.19).
 
-# 💫 About Me:
-🎓 B.Tech Artificial Intelligence & Data Science @ Kongu Engineering College (CGPA: 8.19)  
-🤖 Passionate about Artificial Intelligence, Deep Learning & Computer Vision  
-⚡ Building scalable Full-Stack Web Applications using modern technologies  
-🧠 Exploring advanced AI systems using TensorFlow, OpenCV & YOLOv8  
-🔥 Interested in intelligent automation and real-world AI systems  
+I like starting with a question. How long should a traffic light stay green? Could my phone double as a gamepad? Here’s what I built to find out.
 
----
+## Featured projects
 
-## 🚀 Projects
+<table>
+  <tr>
+    <td width="28%" align="center"><a href="https://github.com/TAKSSHINAMOORTHY/AI-powered-Road-Traffic-Optimization"><img src="./assets/traffic.svg" width="100%" alt="Traffic optimization repository"></a></td>
+    <td><strong><a href="https://github.com/TAKSSHINAMOORTHY/AI-powered-Road-Traffic-Optimization">AI traffic optimization ↗</a></strong><br>
+    Counts vehicles in live video and recommends green-light times based on traffic density. The model achieved <strong>95% detection accuracy</strong>.<br>
+    <sub>Python · YOLOv8 · OpenCV · DeepSORT</sub></td>
+  </tr>
+  <tr>
+    <td width="28%" align="center"><a href="https://github.com/TAKSSHINAMOORTHY/PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac"><img src="./assets/omnipad.svg" width="100%" alt="OmniPad repository"></a></td>
+    <td><strong><a href="https://github.com/TAKSSHINAMOORTHY/PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac">OmniPad ↗</a></strong><br>
+    Turns an Android phone into a Bluetooth gamepad for Mac, Windows and emulators. Players can move the controls and adjust the triggers.<br>
+    <sub>Java · Android · Bluetooth</sub></td>
+  </tr>
+  <tr>
+    <td width="28%" align="center"><a href="https://github.com/TAKSSHINAMOORTHY/RegulatorIQ"><img src="./assets/regulator.svg" width="100%" alt="RegulatorIQ repository"></a></td>
+    <td><strong><a href="https://github.com/TAKSSHINAMOORTHY/RegulatorIQ">RegulatorIQ ↗</a></strong><br>
+    Answers questions about banking regulations using only official Reserve Bank of India documents. The search excludes third-party copies and news summaries.<br>
+    <sub>Python · Retrieval-augmented generation (RAG)</sub></td>
+  </tr>
+</table>
 
-### 🔹 Brain Tumor Detection using U-Net
-- 🧠 Deep learning-based medical image segmentation system  
-- 📈 Achieved 92% accuracy using TensorFlow & U-Net architecture  
-- 🩺 MRI-based tumor detection and segmentation  
+### More work
 
-### 🔹 AI Traffic Optimization using YOLOv8
-- 🚦 Smart traffic monitoring and signal optimization system  
-- 🎯 Achieved 95% detection accuracy using Computer Vision  
-- 📹 Real-time vehicle detection and density analysis  
+- **[Brain tumor segmentation](https://github.com/TAKSSHINAMOORTHY/Brain-Tumor-Detection-Using-DeepLearning)** — I trained a U-Net in TensorFlow to outline tumor regions in MRI scans, achieving **92% accuracy**.
+- **[Soil classification](https://github.com/TAKSSHINAMOORTHY/Soil-Classification-Using-Deep-Learning)** — I used transfer learning with MobileNetV2 to classify soil types from photos.
+- **Billing and enterprise management** — I built a MERN app that brings sign-in, billing and business analytics into one dashboard.
 
-### 🔹 Soil Classification using CNN
-- 🌱 AI-powered soil type classification system  
-- 📊 Built using TensorFlow & MobileNetV2  
-- ⚡ Optimized for high-accuracy image classification  
+## Tech stack
 
-### 🔹 Billing & Enterprise Management System
-- 💼 Enterprise-level business management application  
-- 🌐 Developed using MERN Stack  
-- 🔐 Includes authentication, billing management & analytics dashboard  
+**AI and computer vision** · Python, TensorFlow, Keras, OpenCV, YOLOv8, CNNs, transfer learning  
+**Web development** · JavaScript, React, Node.js, Express.js  
+**Databases** · SQL, MongoDB, MySQL, PostgreSQL  
+**Other languages** · C, C++, Java  
+**Tools and deployment** · Git, VS Code, Vercel, Render
 
----
+## Awards and certifications
 
-## 🌐 Socials:
-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taksshinamoorthyvt/) Taksshinamoorthy V T 
-- [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:taksshinamoorthy@gmail.com) taksshinamoorthy@gmail.com
-- [![GitHub](https://img.shields.io/badge/GitHub-100000?logo=github&logoColor=white)](https://github.com/TAKSSHINAMOORTHY) TAKSSHINAMOORTHY
+- **First prize** · Tamizhan Skills Ideathon 2026
+- **Best Innovation in Hiring Award** · GCC X Shift 2025
+- **Finalist** · KEC BYTS Hackathon
 
----
+<details>
+<summary><strong>Developer certifications</strong></summary>
 
-# 💻 Tech Stack:
+- MongoDB Associate Developer Certification
+- Oracle APEX Cloud Developer Certification
 
-### 👨‍💻 Languages
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🌐 Web Development
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### 🤖 AI / ML
-![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
-![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
-
-- YOLOv8 | CNNs | Transfer Learning | Deep Learning | Computer Vision  
-
-### ⚙️ Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
-![VS Code](https://img.shields.io/badge/VSCode-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+</details>
 
 ---
 
-
-## 🏆 Achievements
-- 🥇 1st Prize — 2026 Ideathon by Tamizhan Skills  
-- 🥇 GCC X Shift 2025 – Best Innovation in Hiring Award  
-- 🏅 KEC BYTS Hackathon Finalist  
-- 🚀 Developed multiple AI-powered real-world applications  
-
----
-
-## 📜 Certifications
-- ✔ MongoDB Associate Developer Certification  
-- ✔ Oracle APEX Cloud Developer Certification  
-
----
-
-## 🎯 Leadership
-- 👑 Active Contributor in AI & Full-Stack Development Projects  
-- 🚀 Passionate about innovation, teamwork & scalable AI systems  
-
----
-
-⭐️ *"Building intelligent systems that solve real-world problems."*
+**Working on computer vision or a full-stack app?** [Email me](mailto:taksshinamoorthy@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/taksshinamoorthyvt/).
