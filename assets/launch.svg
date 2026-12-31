@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 32 32"><style>
+@keyframes glow{0%,100%{opacity:1}50%{opacity:.22}}
+@keyframes lift{0%,100%{transform:translateY(1px)}50%{transform:translateY(-2px)}}
+@keyframes scan{0%,100%{transform:translateY(-6px)}50%{transform:translateY(6px)}}
+@keyframes rise{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fly{from{transform:translateX(-550px)}to{transform:translateX(550px)}}
+@keyframes shine{0%,64%{transform:translateX(-60px)}100%{transform:translateX(205px)}}
+@keyframes dash{to{stroke-dashoffset:-32}}
+@media(prefers-reduced-motion:reduce){g{animation:none!important}.shine{opacity:0}}
+</style><rect width="32" height="32" rx="7" fill="#21183f"/><g style="transform-origin:16px 16px;animation:lift 4s ease-in-out 0s infinite"><path d="M10 17V13H13V10H16V7H20V5H27V12H25V16H22V19H19V22H15Z" fill="#fff1d8"/><path d="M7 16H4V13H8V10H13V14H10V16ZM16 22H19V19H22V24H19V28H16Z" fill="#ff91ad"/><rect x="18" y="10" width="5" height="5" fill="#21183f"/><rect x="19" y="11" width="3" height="3" fill="#a1ceff"/><g style="transform-origin:16px 16px;animation:glow 1.2s ease-in-out 0s infinite"><path d="M9 19H13V23H10V26H6V27H5V22H9Z" fill="#ffc38a"/></g></g></svg>

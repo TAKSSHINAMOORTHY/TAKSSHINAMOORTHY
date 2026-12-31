@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 32 32"><style>
+@keyframes glow{0%,100%{opacity:1}50%{opacity:.22}}
+@keyframes lift{0%,100%{transform:translateY(1px)}50%{transform:translateY(-2px)}}
+@keyframes scan{0%,100%{transform:translateY(-6px)}50%{transform:translateY(6px)}}
+@keyframes rise{0%,100%{transform:scaleY(.55)}50%{transform:scaleY(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fly{from{transform:translateX(-550px)}to{transform:translateX(550px)}}
+@keyframes shine{0%,64%{transform:translateX(-60px)}100%{transform:translateX(205px)}}
+@keyframes dash{to{stroke-dashoffset:-32}}
+@media(prefers-reduced-motion:reduce){g{animation:none!important}.shine{opacity:0}}
+</style><rect width="32" height="32" rx="7" fill="#21183f"/><path d="M6 10l7 6-7 6" fill="none" stroke="#89f3da" stroke-width="3"/><g style="transform-origin:16px 16px;animation:glow 1.6s ease-in-out 0s infinite"><rect x="16" y="20" width="10" height="3" fill="#ffc38a"/></g></svg>

@@ -27,7 +27,7 @@ def render(user, repos):
     lines = [BEGIN, '| Public repos | Stars received | Forks received | Followers |',
              '| :---: | :---: | :---: | :---: |',
              f"| **{user['public_repos']}** | **{stars}** | **{forks}** | **{user['followers']}** |",
-             '', '### Recently updated projects', '']
+             '', '### <img src="./assets/branch.svg" width="28" height="28" align="absmiddle" alt=""> Recently updated projects', '']
     for r in recent:
         name = r['name']
         lines.append(f"- [{name}](https://github.com/{OWNER}/{name}) · {r['pushed_at'][:10]}")
@@ -53,3 +53,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

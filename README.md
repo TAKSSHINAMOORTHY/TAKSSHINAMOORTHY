@@ -7,15 +7,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/TAKSSHINAMOORTHY/TAKSSHINAMOORTHY/raw/refs/heads/main/Taksshinamoorthy-VT.pdf"><strong>Download résumé (PDF)</strong></a> &nbsp; · &nbsp;
+  <a href="https://github.com/TAKSSHINAMOORTHY/TAKSSHINAMOORTHY/raw/refs/heads/main/Taksshinamoorthy-VT.pdf"><img src="./assets/download.svg" width="22" height="22" align="absmiddle" alt=""> <strong>Download résumé (PDF)</strong></a> &nbsp; · &nbsp;
   <img src="https://komarev.com/ghpvc/?username=TAKSSHINAMOORTHY&amp;label=Profile%20views&amp;color=7653b6&amp;style=flat" alt="Profile views">
 </p>
+
+## <img src="./assets/terminal.svg" width="32" height="32" align="absmiddle" alt=""> About me
 
 I’m **Taksshinamoorthy V T**, an AI and full-stack developer studying Artificial Intelligence and Data Science at **Kongu Engineering College** (B.Tech, CGPA 8.19).
 
 I like starting with a question. How long should a traffic light stay green? Could my phone double as a gamepad? Here’s what I built to find out.
 
-## Featured projects
+## <img src="./assets/launch.svg" width="32" height="32" align="absmiddle" alt=""> Featured projects
 
 <table>
   <tr>
@@ -38,13 +40,15 @@ I like starting with a question. How long should a traffic light stay green? Cou
   </tr>
 </table>
 
-### More work
+### <img src="./assets/folder.svg" width="28" height="28" align="absmiddle" alt=""> More work
 
-- **[Brain tumor segmentation](https://github.com/TAKSSHINAMOORTHY/Brain-Tumor-Detection-Using-DeepLearning)** — I trained a U-Net in TensorFlow to outline tumor regions in MRI scans, achieving **92% accuracy**.
-- **[Soil classification](https://github.com/TAKSSHINAMOORTHY/Soil-Classification-Using-Deep-Learning)** — I used transfer learning with MobileNetV2 to classify soil types from photos.
-- **Billing and enterprise management** — I built a MERN app that brings sign-in, billing and business analytics into one dashboard.
+<img src="./assets/scan.svg" width="26" height="26" align="absmiddle" alt=""> **[Brain tumor segmentation](https://github.com/TAKSSHINAMOORTHY/Brain-Tumor-Detection-Using-DeepLearning)** — I trained a U-Net in TensorFlow to outline tumor regions in MRI scans, achieving **92% accuracy**.
 
-## Internship timeline
+<img src="./assets/leaf.svg" width="26" height="26" align="absmiddle" alt=""> **[Soil classification](https://github.com/TAKSSHINAMOORTHY/Soil-Classification-Using-Deep-Learning)** — I used transfer learning with MobileNetV2 to classify soil types from photos.
+
+<img src="./assets/chart.svg" width="26" height="26" align="absmiddle" alt=""> **Billing and enterprise management** — I built a MERN app that brings sign-in, billing and business analytics into one dashboard.
+
+## <img src="./assets/case.svg" width="32" height="32" align="absmiddle" alt=""> Internship timeline
 
 **Dec 2025 – Apr 2026 · PunchBiz**  
 Full Stack Data Scientist Intern · Remote
@@ -56,7 +60,7 @@ Frontend Engineer Intern · Remote
 
 I built reusable React components across five or more projects and improved how the layouts worked across browsers and screen sizes.
 
-## Tech stack
+## <img src="./assets/gear.svg" width="32" height="32" align="absmiddle" alt=""> Tech stack
 
 <img src="./assets/technologies.svg" width="100%" alt="Python, React, TypeScript, Node.js, MongoDB, TensorFlow and Git">
 
@@ -66,34 +70,35 @@ I built reusable React components across five or more projects and improved how 
 **Other languages** · C, C++, Java  
 **Tools and deployment** · Git, VS Code, Vercel, Render
 
-## GitHub activity
+## <img src="./assets/chart.svg" width="32" height="32" align="absmiddle" alt=""> GitHub activity
 
 <!-- activity:start -->
 | Public repos | Stars received | Forks received | Followers |
 | :---: | :---: | :---: | :---: |
 | **22** | **0** | **0** | **3** |
 
-### Recently updated projects
+### <img src="./assets/branch.svg" width="28" height="28" align="absmiddle" alt=""> Recently updated projects
 
 - [PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac](https://github.com/TAKSSHINAMOORTHY/PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac) · 2026-12-31
 - [newprp2](https://github.com/TAKSSHINAMOORTHY/newprp2) · 2026-12-17
 - [newrep](https://github.com/TAKSSHINAMOORTHY/newrep) · 2026-12-17
 <!-- activity:end -->
 
-## Awards and certifications
+## <img src="./assets/cup.svg" width="32" height="32" align="absmiddle" alt=""> Awards and certifications
 
 - **First prize** · Tamizhan Skills Ideathon 2026
 - **Best Innovation in Hiring Award** · GCC X Shift 2025
 - **Finalist** · KEC BYTS Hackathon
 
 <details>
-<summary><strong>Developer certifications</strong></summary>
+<summary><img src="./assets/seal.svg" width="24" height="24" align="absmiddle" alt=""> <strong>Developer certifications</strong></summary>
 
 - MongoDB Associate Developer Certification
 - Oracle APEX Cloud Developer Certification
 
 </details>
 
----
+<img src="./assets/flight.svg" width="100%" alt="">
 
 **Working on computer vision or a full-stack app?** [Email me](mailto:taksshinamoorthy@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/taksshinamoorthyvt/).
+
