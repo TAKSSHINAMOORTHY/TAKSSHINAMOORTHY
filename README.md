@@ -69,10 +69,15 @@ I built reusable React components across five or more projects and improved how 
 ## GitHub activity
 
 <!-- activity:start -->
-[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FTAKSSHINAMOORTHY&query=%24.public_repos&label=Public%20repos&color=7653b6)](https://github.com/TAKSSHINAMOORTHY?tab=repositories)
-![GitHub followers](https://img.shields.io/github/followers/TAKSSHINAMOORTHY?style=flat&color=7653b6)
+| Public repos | Stars received | Forks received | Followers |
+| :---: | :---: | :---: | :---: |
+| **22** | **0** | **0** | **3** |
 
-[Recently updated projects ↗](https://github.com/TAKSSHINAMOORTHY?tab=repositories&sort=updated)
+### Recently updated projects
+
+- [PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac](https://github.com/TAKSSHINAMOORTHY/PS2-PS3-PS4-PS5-Controller-for-Android-to-Windows-and-Mac) · 2026-12-31
+- [newprp2](https://github.com/TAKSSHINAMOORTHY/newprp2) · 2026-12-17
+- [newrep](https://github.com/TAKSSHINAMOORTHY/newrep) · 2026-12-17
 <!-- activity:end -->
 
 ## Awards and certifications
